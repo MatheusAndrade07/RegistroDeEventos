@@ -10,3 +10,5 @@ builder.Services.AddDbContext<EventosContexto>(opcoes =>
 var app = builder.Build();
 app.MapearEventos();
 app.Run();
+
+public partial class Program;
