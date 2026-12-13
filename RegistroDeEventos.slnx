@@ -2,4 +2,7 @@
   <Folder Name="/src/">
     <Project Path="src/RegistroDeEventos.Api/RegistroDeEventos.Api.csproj" />
   </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/RegistroDeEventos.Tests/RegistroDeEventos.Tests.csproj" />
+  </Folder>
 </Solution>
